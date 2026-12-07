@@ -1,3 +1,5 @@
+from tkinter import *
+
 #test
 nombre=input(Entreun nombre)
 nom=input("Entre votre nom")
