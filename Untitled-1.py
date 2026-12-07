@@ -1,5 +1,10 @@
 from tkinter import *
 
+fen = Tk()
+fen.title("Répertoire")
+fen.geometry("1080x720")
+fen.config(bg="lightgray")
+fen.mainloop()
 #test
 nombre=input(Entreun nombre)
 nom=input("Entre votre nom")
