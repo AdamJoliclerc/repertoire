@@ -1,9 +1,15 @@
 from tkinter import *
 
+# initialisation de la fenêtre
 fen = Tk()
 fen.title("Répertoire")
 fen.geometry("1080x720")
 fen.config(bg="lightgray")
+
+#code interieur
+
+
+#boucle de demarrage de la fenêtre
 fen.mainloop()
 
 #test
